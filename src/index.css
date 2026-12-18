@@ -1,0 +1,43 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-base: #11091C;
+  --bg-surface: #1C112D;
+  --bg-brand: #241738;
+  --accent-amber: #F59E0B;
+  --accent-cyan: #06B6D4;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: var(--bg-base);
+  color: #F3F4F6;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #11091C;
+}
+::-webkit-scrollbar-thumb {
+  background: #3B265C;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F59E0B;
+}
+
+.leaflet-container {
+  background: #11091C !important;
+  font-family: inherit;
+}
